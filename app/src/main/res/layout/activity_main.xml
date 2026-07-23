@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/titleView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Buds AI Control"
+        android:textColor="#F8FAFC"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/modeTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Modo ANC"
+        android:textColor="#38BDF8"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/titleView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/modeDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="La IA usa los tres micrófonos para analizar el ruido exterior y crear una cancelación activa más precisa."
+        android:textColor="#E2E8F0"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/modeTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/micSummary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="Mic 1: voz • Mic 2: ruido ambiental • Mic 3: cancelación"
+        android:textColor="#CBD5E1"
+        android:textSize="15sp"
+        app:layout_constraintTop_toBottomOf="@id/modeDescription"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/scoreView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:padding="14dp"
+        android:background="#111827"
+        android:text="Clarity score: 89%"
+        android:textColor="#F8FAFC"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/micSummary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/ancButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="ANC"
+        android:textAllCaps="false"
+        app:layout_constraintTop_toBottomOf="@id/scoreView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/transparencyButton"
+        app:layout_constraintHorizontal_chainStyle="packed" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/transparencyButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="Transparency"
+        android:textAllCaps="false"
+        app:layout_constraintTop_toTopOf="@id/ancButton"
+        app:layout_constraintBottom_toBottomOf="@id/ancButton"
+        app:layout_constraintStart_toEndOf="@id/ancButton"
+        app:layout_constraintEnd_toStartOf="@id/voiceButton" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/voiceButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="Voice Focus"
+        android:textAllCaps="false"
+        app:layout_constraintTop_toTopOf="@id/ancButton"
+        app:layout_constraintBottom_toBottomOf="@id/ancButton"
+        app:layout_constraintStart_toEndOf="@id/transparencyButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
